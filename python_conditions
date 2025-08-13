@@ -1,0 +1,28 @@
+num = 2
+
+if (num>0) :
+   print(num,  "is a positive number")
+
+else:
+  print(num, "is a negtive number")
+
+  #help find the profit 
+
+actualcost = float(input ("Please enter the amount price"))
+saleamount = float(input("Please enter how much you sold it for"))
+amount = (saleamount-actualcost)
+  
+if saleamount>actualcost: 
+ print ("You have a profit = {0}".format(amount))
+
+else:
+  print ("Sorry there wasnt any profit!")
+  
+
+
+  #finding out if a number is odd or even
+  number = float(input("please enter your number"))
+if number%2==0 :
+  print("your number is even")
+else :
+  print("your number is odd")
